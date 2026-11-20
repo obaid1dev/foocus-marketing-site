@@ -15,6 +15,7 @@ export const Route = createFileRoute("/terms")({
       { property: "og:description", content: DESCRIPTION },
       { property: "og:type", content: "article" },
       { property: "og:url", content: "/terms" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: "/terms" }],
   }),
@@ -71,11 +72,10 @@ function TermsPage() {
           heading: "Your account",
           body: (
             <p>
-              Foocus may require an account so that your tasks, settings, and related data can be
-              associated with you and synchronised across supported sessions or devices.
-              Authentication may be provided through the sign-in methods made available in the app.
-              You are responsible for keeping your account credentials and authentication methods
-              secure and for activity under your account.
+              You can use Foocus without signing in; in that case, your data is stored locally on
+              your device. If you choose to sign in with Google, your account and tasks are saved
+              with your account. You are responsible for keeping your sign-in method secure and for
+              activity under your account.
             </p>
           ),
         },

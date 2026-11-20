@@ -63,10 +63,12 @@ export function SiteHeader() {
 
         <div className="hidden items-center gap-3 md:flex">
           <a
-            href="/#get-foocus"
+            href="https://play.google.com/store/apps/details?id=com.obaid.foocus"
+            target="_blank"
+            rel="noreferrer"
             className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground shadow-soft transition-colors hover:bg-primary/90"
           >
-            Get Foocus
+            Get Foocus on Google Play
           </a>
         </div>
 
@@ -114,11 +116,13 @@ export function SiteHeader() {
             </Link>
           </nav>
           <a
-            href="/#get-foocus"
+            href="https://play.google.com/store/apps/details?id=com.obaid.foocus"
+            target="_blank"
+            rel="noreferrer"
             onClick={() => setOpen(false)}
             className="mt-5 block rounded-md bg-primary px-4 py-3 text-center text-sm font-semibold text-primary-foreground"
           >
-            Get Foocus
+            Get Foocus on Google Play
           </a>
         </div>
       )}

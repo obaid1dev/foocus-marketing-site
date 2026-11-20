@@ -33,6 +33,7 @@ export const Route = createFileRoute("/")({
       { property: "og:description", content: DESCRIPTION },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/" },
+      { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: TITLE },
       { name: "twitter:description", content: DESCRIPTION },
     ],
@@ -143,10 +144,12 @@ function Hero() {
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <a
-              href="#get-foocus"
+              href="https://play.google.com/store/apps/details?id=com.obaid.foocus"
+              target="_blank"
+              rel="noreferrer"
               className="inline-flex items-center justify-center rounded-md bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-soft transition-colors hover:bg-primary/90"
             >
-              Get Foocus
+              Get Foocus on Google Play
             </a>
             <a
               href="#how-it-works"
@@ -495,7 +498,7 @@ const FAQS = [
   },
   {
     q: "What happens to my data?",
-    a: "Your tasks, history and analytics are stored so they are available when you open the app. We do not sell your data. See the full details in the Privacy Policy.",
+    a: "You can skip Google sign-in and use Foocus with your data stored locally on your device. If you sign in with Google, your account and tasks are saved with your account. See the Privacy Policy for details.",
   },
   {
     q: "How do I get support?",
@@ -550,10 +553,12 @@ function FinalCta() {
             </p>
             <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
               <a
-                href="mailto:foocus.app@gmail.com?subject=Get%20Foocus"
+                href="https://play.google.com/store/apps/details?id=com.obaid.foocus"
+                target="_blank"
+                rel="noreferrer"
                 className="inline-flex items-center justify-center rounded-md bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-soft transition-colors hover:bg-primary/90"
               >
-                Get Foocus
+                Get Foocus on Google Play
               </a>
               <a
                 href="#features"

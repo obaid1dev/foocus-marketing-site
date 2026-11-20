@@ -28,7 +28,10 @@ export function SiteFooter() {
               { label: "Features", href: "/#features" },
               { label: "How it works", href: "/#how-it-works" },
               { label: "FAQ", href: "/#faq" },
-              { label: "Get Foocus", href: "/#get-foocus" },
+              {
+                label: "Get Foocus on Google Play",
+                href: "https://play.google.com/store/apps/details?id=com.obaid.foocus",
+              },
             ]}
           />
 
@@ -76,10 +79,12 @@ export function SiteFooter() {
               </li>
               <li>
                 <a
-                  href="/#get-foocus"
+                  href="https://play.google.com/store/apps/details?id=com.obaid.foocus"
+                  target="_blank"
+                  rel="noreferrer"
                   className="text-foreground transition-colors hover:text-primary"
                 >
-                  Get Foocus
+                  Get Foocus on Google Play
                 </a>
               </li>
             </ul>

@@ -15,6 +15,7 @@ export const Route = createFileRoute("/privacy")({
       { property: "og:description", content: DESCRIPTION },
       { property: "og:type", content: "article" },
       { property: "og:url", content: "/privacy" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: "/privacy" }],
   }),
@@ -54,8 +55,10 @@ function PrivacyPage() {
           body: (
             <ul>
               <li>
-                <strong>Task content.</strong> The tasks you create, their categories, and whether
-                they are complete.
+                <strong>Task content.</strong> Your tasks, categories, completion history, and
+                analytics. If you skip Google sign-in, this information is stored locally on your
+                device. If you sign in with Google, your account and tasks are saved with your
+                account.
               </li>
               <li>
                 <strong>Assistant messages.</strong> The text you send to the in-app assistant so it
@@ -66,10 +69,10 @@ function PrivacyPage() {
                 figures shown on the analytics screen.
               </li>
               <li>
-                <strong>Account and purchase state.</strong> Account identifiers and authentication
-                information needed to provide your Foocus account and sync your data — such as your
-                account/user ID and authentication-related information — and whether an active
-                subscription exists.
+                <strong>Account and purchase state.</strong> If you sign in with Google, we process
+                the account identifier and authentication information needed to provide your account
+                and save your tasks. Purchase state may also be processed when you have a
+                subscription.
               </li>
             </ul>
           ),
@@ -105,13 +108,14 @@ function PrivacyPage() {
           heading: "Retention and deletion",
           body: (
             <p>
-              Your tasks stay available until you delete them or request deletion of your account.
-              Foocus does not promise a fixed retention period for backups, security logs, or
+              If you use Foocus without signing in, your app data is stored locally on your device.
+              If you sign in with Google, your account and tasks are saved with your account. You
+              can delete a signed-in account from Settings in the app, or request deletion by
+              emailing us from the email address associated with your account. We will delete your
+              account and associated personal data, subject to any data we are legally required to
+              retain. Foocus does not promise a fixed retention period for backups, security logs, or
               operational records because retention may vary depending on technical, security,
-              legal, and operational requirements. When you request account or data deletion, Foocus
-              will take reasonable steps to delete the applicable data, subject to information that
-              must be retained for legitimate legal, security, fraud-prevention, or operational
-              purposes. To request deletion, email{" "}
+              legal, and operational requirements. To request deletion, email{" "}
               <a className="text-primary underline" href="mailto:foocus.app@gmail.com">
                 foocus.app@gmail.com
               </a>
@@ -124,7 +128,8 @@ function PrivacyPage() {
           heading: "Your choices",
           body: (
             <ul>
-              <li>Delete individual tasks at any time from inside the app.</li>
+              <li>Delete individual tasks from inside the app.</li>
+              <li>Delete your signed-in account in Settings or request deletion by email.</li>
               <li>Request a copy of your data or its deletion by email.</li>
               <li>
                 Depending on where you live, you may have additional rights under applicable privacy

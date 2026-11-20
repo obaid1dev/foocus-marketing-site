@@ -15,6 +15,7 @@ export const Route = createFileRoute("/delete-account")({
       { property: "og:description", content: DESCRIPTION },
       { property: "og:type", content: "article" },
       { property: "og:url", content: "/delete-account" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: "/delete-account" }],
   }),
@@ -30,23 +31,42 @@ function DeleteAccountPage() {
         month: "long",
         day: "numeric",
       })}
-      intro="You can request permanent deletion of your Foocus account and associated personal data at any time. This page explains how."
+      intro="Delete your signed-in Foocus account from Settings in the app, or request deletion by email."
       relatedLabel="Privacy Policy"
       relatedHref="/privacy"
       sections={[
         {
           id: "how-to-request",
-          heading: "How to request deletion",
+          heading: "Delete your account in Foocus",
+          body: (
+            <ul>
+              <li>Open Foocus and go to Settings.</li>
+              <li>Select Delete account and follow the in-app confirmation.</li>
+            </ul>
+          ),
+        },
+        {
+          id: "email-request",
+          heading: "Request deletion by email",
           body: (
             <p>
-              Email us at{" "}
+              You can also email us at{" "}
               <a className="text-primary underline" href="mailto:foocus.app@gmail.com">
                 foocus.app@gmail.com
               </a>{" "}
-              from the email address associated with your Foocus account. In your message, clearly
-              state that you want to delete your account and associated data. If you no longer have
-              access to that email address, include as much identifying information as you can so we
-              can verify ownership before processing your request.
+              from the email address associated with your Foocus account. State that you want your
+              account and associated data deleted. If you cannot access that email address, include
+              information that helps us verify account ownership.
+            </p>
+          ),
+        },
+        {
+          id: "local-data",
+          heading: "If you use Foocus without signing in",
+          body: (
+            <p>
+              When you skip Google sign-in, your data is stored locally on your device and is not
+              associated with a Foocus account. Account deletion applies to signed-in accounts.
             </p>
           ),
         },
@@ -78,13 +98,11 @@ function DeleteAccountPage() {
         },
         {
           id: "processing-time",
-          heading: "Processing time",
+          heading: "What happens to your data",
           body: (
             <p>
-              We aim to process deletion requests within 30 days of verifying your identity. You will
-              receive a confirmation email once your account has been permanently deleted. Until then,
-              avoid creating a new account with the same credentials if you want deletion to complete
-              cleanly.
+              We will process your deletion request and permanently delete your account and
+              associated personal data, subject to any data we are legally required to retain.
             </p>
           ),
         },
