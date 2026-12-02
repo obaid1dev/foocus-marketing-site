@@ -16,14 +16,17 @@ import {
   Tags,
 } from "lucide-react";
 
-import appAi from "@/assets/app-ai.jpg.asset.json";
-import appAnalytics from "@/assets/app-analytics.jpg.asset.json";
-import appHistory from "@/assets/app-history.jpg.asset.json";
-import appHome from "@/assets/app-home.jpg.asset.json";
-import appTasks from "@/assets/app-tasks.jpg.asset.json";
 import { Reveal } from "@/components/site/Reveal";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { SiteHeader } from "@/components/site/SiteHeader";
+
+const SCREENSHOTS = {
+  ai: "/images/screenshots/foocus-ai.jpg",
+  analytics: "/images/screenshots/foocus-analytics.jpg",
+  history: "/images/screenshots/foocus-history.jpg",
+  home: "/images/screenshots/foocus-home.jpg",
+  tasks: "/images/screenshots/foocus-tasks.jpg",
+};
 
 const TITLE = "Foocus — AI task management that keeps your day focused";
 const DESCRIPTION =
@@ -172,12 +175,12 @@ function Hero() {
           <div className="absolute inset-x-6 bottom-6 top-10 -z-10 border border-border bg-surface" />
           <div className="grid grid-cols-2 gap-4 sm:gap-5">
             <Phone
-              src={appHome.url}
+              src={SCREENSHOTS.home}
               alt="Foocus home screen showing progress, in-progress tasks and task groups"
               eager
             />
             <Phone
-              src={appAi.url}
+              src={SCREENSHOTS.ai}
               alt="Foocus AI assistant chat adding five tasks from a single message"
               className="mt-8"
               eager
@@ -263,7 +266,7 @@ function Features() {
                 </p>
               </div>
               <Phone
-                src={appAi.url}
+                src={SCREENSHOTS.ai}
                 alt="Foocus assistant turning a sentence into five categorised tasks"
                 className="w-full max-w-[220px] shrink-0 self-center"
               />
@@ -342,17 +345,17 @@ function Features() {
 function Showcase() {
   const screens = [
     {
-      src: appTasks.url,
+      src: SCREENSHOTS.tasks,
       alt: "Today's tasks list in Foocus with All, To-do and Done filters",
       caption: "Today",
     },
     {
-      src: appHistory.url,
+      src: SCREENSHOTS.history,
       alt: "Foocus history screen with a week of days and completion ring",
       caption: "History",
     },
     {
-      src: appAnalytics.url,
+      src: SCREENSHOTS.analytics,
       alt: "Foocus analytics with productivity, streak, weekly score and category breakdown",
       caption: "Analytics",
     },
@@ -470,7 +473,7 @@ function Intelligence() {
         </Reveal>
         <Reveal delay={100} className="justify-self-center">
           <Phone
-            src={appAi.url}
+            src={SCREENSHOTS.ai}
             alt="Foocus assistant conversation adding tasks and reporting the remaining daily limit"
             className="max-w-[300px]"
           />

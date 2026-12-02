@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+Serve site screenshots from `public/` with root-relative URLs so static hosting includes them without Lovable-only asset infrastructure.
